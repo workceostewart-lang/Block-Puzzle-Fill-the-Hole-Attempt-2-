@@ -1,0 +1,6 @@
+{
+  "name": "Fill the Hole",
+  "description": "An addictive 8x8 block puzzle game. Drag and drop colorful shapes onto the board to fill entire rows or columns and clear them for massive combo points!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

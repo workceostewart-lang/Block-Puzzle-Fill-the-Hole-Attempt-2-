@@ -1,0 +1,15 @@
+# Agent Progress Tracking: Fill the Hole
+
+## Roadmap
+
+- [x] Project Setup & Config Verification
+- [x] Type Definitions & Constants (`src/types.ts`)
+- [x] Grid & Block Generation Logic (`src/utils/gameLogic.ts`)
+- [x] Interactive Canvas/Drag-and-Drop Implementation
+- [x] Line Clearing, Combo, and Cascade systems
+- [x] Game Over Detection
+- [x] Score, Stats, and Local Storage High Score
+- [x] UI / Styling / Responsive Layout in `src/App.tsx`
+- [x] Extra polish (Animations, Custom themes, Accessibility options, SFX Synthesis via Web Audio API)
+- [x] Verification and Deployment instructions
+
